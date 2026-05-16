@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | VS Code | 已安装 | 中文界面，`code` 命令可用 |
 | Codex CLI | 已安装 | 来自 OpenAI/ChatGPT VS Code 扩展 |
-| Git | 已安装 | 全局用户名和邮箱已配置 |
+| Git | 已安装 | Homebrew Git 2.54.0：`~/.homebrew/bin/git`；全局用户名和邮箱已配置 |
 | GitHub CLI | 已安装 | `gh` 可用 |
 | Node.js/npm | 已安装 | 用户目录安装 |
 | Python/pip | 已安装 | 来自 Xcode Command Line Tools |
@@ -44,10 +44,25 @@ docker compose version
 tools/check-local-services.sh
 ```
 
+## 已安装 Homebrew 公式
+
+| 公式 | 版本 | 说明 |
+| --- | --- | --- |
+| git | 2.54.0 | 新版 Git，优先于系统 Apple Git |
+| gettext | 1.0 | Git 依赖，从源码构建 |
+| libunistring | 1.4.2 | gettext 依赖，从源码构建 |
+| pcre2 | 10.47_1 | Git 依赖 |
+| pkgconf | 2.5.1 | Git 构建依赖 |
+
+## 已知限制
+
+- GitHub API 通过 `gh api` 可用。
+- GitHub HTTPS Git 传输仍可能卡在 `git-remote-https`；后续建议改用 SSH remote。
+
 ## 待登记服务
 
 后续如果运行数据库、网站、API、自动化任务或 Docker Compose 项目，在这里登记：
 
 | 服务 | 类型 | 端口 | 启动方式 | 状态 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| 暂无 | - | - | - | - | - |
+| welcome-to-docker | Docker 容器 | 8088 -> 80 | Docker Desktop 示例容器 | 运行中 | 镜像：`docker/welcome-to-docker:latest` |

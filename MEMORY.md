@@ -7,6 +7,7 @@
 - 当前工作区已作为本机智能体服务工程管理。
 - VS Code 已切换中文界面，并安装中文语言包。
 - Codex、VS Code、Node.js、npm、Git、GitHub CLI、Python、pip、jq、Homebrew、Docker CLI、Docker Compose、kubectl 已配置。
+- Git 优先使用 Homebrew 版本：`~/.homebrew/bin/git`，当前为 `git 2.54.0`。
 - Homebrew 使用用户目录安装：`~/.homebrew/bin/brew`，不是系统默认 `/usr/local/bin/brew`。
 - 常用用户命令目录：`~/.local/bin`，已加入 bash/zsh PATH。
 
@@ -45,6 +46,9 @@
 ## Git 规则
 
 - Git 全局用户名和邮箱已经配置。
+- 当前仓库远端：`https://github.com/yiwei198058-ai/awesun.git`。
+- `gh` 已登录 GitHub 账号 `yiwei198058-ai`，GitHub API 可用。
+- 2026-05-17 发现：即使安装 Homebrew Git 2.54.0 后，GitHub HTTPS 的 `git fetch` / `git ls-remote` 仍可能卡在 `git-remote-https`；需要同步远端内容时可临时使用 `gh api`，长期建议改用 SSH remote。
 - 提交代码前可以用以下命令确认：
 
 ```bash
