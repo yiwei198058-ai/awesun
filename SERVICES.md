@@ -65,4 +65,4 @@ tools/check-local-services.sh
 
 | 服务 | 类型 | 端口 | 启动方式 | 状态 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| welcome-to-docker | Docker 容器 | 8088 -> 80 | Docker Desktop 示例容器 | 运行中 | 镜像：`docker/welcome-to-docker:latest` |
+| welcome-to-docker | Docker 容器 | 8088 -> 80 | Docker Desktop 示例容器 | 已停止 | 镜像：`docker/welcome-to-docker:latest`；2026-05-26 检查为 `Exited (255)` |
